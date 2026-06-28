@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<title>Weekly Report — TaskForge</title>
+<style>
+  body { margin:0; padding:0; background:#F8F5F0; font-family:'Helvetica Neue',Arial,sans-serif; }
+  .wrapper { max-width:600px; margin:40px auto; background:#fff; border:4px solid #000; box-shadow:8px 8px 0 #000; }
+  .header { background:#0D0D0D; border-bottom:4px solid #FFD60A; padding:32px 40px; }
+  .header h1 { margin:0; font-size:28px; font-weight:900; color:#FFD60A; text-transform:uppercase; }
+  .header p { margin:8px 0 0; font-size:14px; color:#aaa; }
+  .body { padding:40px; }
+  .week-range { background:#FFD60A; border:3px solid #000; padding:10px 20px; display:inline-block; font-weight:900; font-size:13px; text-transform:uppercase; letter-spacing:0.07em; margin-bottom:24px; }
+  .stats { display:flex; gap:16px; margin:24px 0; }
+  .stat { flex:1; border:3px solid #000; padding:16px; text-align:center; box-shadow:3px 3px 0 #000; }
+  .stat-value { font-size:36px; font-weight:900; }
+  .stat-label { font-size:11px; text-transform:uppercase; font-weight:700; letter-spacing:0.07em; color:#555; }
+  .stat-completed .stat-value { color:#06D6A0; }
+  .stat-active .stat-value { color:#3A86FF; }
+  .stat-overdue .stat-value { color:#FF006E; }
+  .cta { display:block; margin:32px 0 0; background:#FFD60A; color:#000; text-decoration:none; border:3px solid #000; padding:16px 32px; font-size:16px; font-weight:900; text-transform:uppercase; text-align:center; box-shadow:4px 4px 0 #000; }
+  .footer { border-top:4px solid #FFD60A; padding:24px 40px; background:#0D0D0D; }
+  .footer p { margin:0; color:#aaa; font-size:12px; }
+  .footer strong { color:#FFD60A; }
+</style>
+</head>
+<body>
+<div class="wrapper">
+  <div class="header">
+    <h1>📊 TaskForge</h1>
+    <p>Weekly Report</p>
+  </div>
+  <div class="body">
+    <div class="week-range">{{weekStart}} → {{weekEnd}}</div>
+    <p style="font-size:16px;">Hey <strong>{{userName}}</strong>, here's how your week went.</p>
+    <div class="stats">
+      <div class="stat stat-completed">
+        <div class="stat-value">{{completedThisWeek}}</div>
+        <div class="stat-label">Completed</div>
+      </div>
+      <div class="stat stat-active">
+        <div class="stat-value">{{totalActive}}</div>
+        <div class="stat-label">Active</div>
+      </div>
+      <div class="stat stat-overdue">
+        <div class="stat-value">{{overdue}}</div>
+        <div class="stat-label">Overdue</div>
+      </div>
+    </div>
+    <a class="cta" href="{{CLIENT_URL}}">Plan Next Week →</a>
+  </div>
+  <div class="footer">
+    <p>Sent by <strong>TaskForge</strong> · Weekly report every Sunday at 8AM</p>
+  </div>
+</div>
+</body>
+</html>

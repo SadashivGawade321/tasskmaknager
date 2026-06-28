@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Task Due Tomorrow — TaskForge</title>
+<style>
+  body { margin:0; padding:0; background:#F8F5F0; font-family:'Helvetica Neue',Arial,sans-serif; }
+  .wrapper { max-width:600px; margin:40px auto; background:#fff; border:4px solid #000; box-shadow:8px 8px 0 #000; }
+  .header { background:#FFD60A; border-bottom:4px solid #000; padding:32px 40px; }
+  .header h1 { margin:0; font-size:28px; font-weight:900; color:#000; text-transform:uppercase; letter-spacing:0.05em; }
+  .header p { margin:8px 0 0; font-size:14px; color:#000; font-weight:700; }
+  .body { padding:40px; }
+  .task-block { border:3px solid #000; padding:20px 24px; margin:24px 0; box-shadow:4px 4px 0 #000; }
+  .task-title { font-size:22px; font-weight:900; margin:0 0 8px; color:#000; }
+  .task-meta { font-size:14px; color:#555; margin:4px 0; }
+  .badge { display:inline-block; border:2px solid #000; padding:3px 10px; font-size:11px; font-weight:800; text-transform:uppercase; letter-spacing:0.07em; margin:4px 4px 4px 0; }
+  .badge-critical { background:#FF006E; color:#fff; }
+  .badge-high { background:#FF8500; color:#fff; }
+  .badge-medium { background:#FFD60A; color:#000; }
+  .badge-low { background:#06D6A0; color:#000; }
+  .cta { display:block; margin:32px 0 0; background:#FFD60A; color:#000; text-decoration:none; border:3px solid #000; padding:16px 32px; font-size:16px; font-weight:900; text-transform:uppercase; letter-spacing:0.05em; text-align:center; box-shadow:4px 4px 0 #000; }
+  .footer { border-top:4px solid #000; padding:24px 40px; background:#0D0D0D; }
+  .footer p { margin:0; color:#aaa; font-size:12px; }
+  .footer strong { color:#FFD60A; }
+</style>
+</head>
+<body>
+<div class="wrapper">
+  <div class="header">
+    <h1>⏰ TaskForge</h1>
+    <p>Your task is due in 24 hours</p>
+  </div>
+  <div class="body">
+    <p style="font-size:16px;margin:0 0 8px;">Hey <strong>{{userName}}</strong>,</p>
+    <p style="font-size:15px;color:#444;">Don't let this one slip. You have a task due tomorrow.</p>
+    <div class="task-block">
+      <div class="task-title">{{title}}</div>
+      <p class="task-meta">📅 Due: <strong>{{dueDate}}</strong></p>
+      <p class="task-meta">📁 Category: <strong>{{category}}</strong></p>
+      <span class="badge badge-{{priority}}">{{priority}}</span>
+      <p style="margin:12px 0 0;color:#555;">{{description}}</p>
+    </div>
+    <a class="cta" href="{{CLIENT_URL}}">Open TaskForge →</a>
+  </div>
+  <div class="footer">
+    <p>Sent by <strong>TaskForge</strong> · You enabled reminders for this task</p>
+  </div>
+</div>
+</body>
+</html>
